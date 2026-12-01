@@ -1,6 +1,11 @@
 @import "@jurgengjoncari/default-styles/style.css";
 @import "./components/calculator/style.css";
 
+@font-face {
+    font-family: Segment7;
+    src: url("./assets/Segment7Standard.otf");
+}
+
 body {
     min-height: 100vh;
     display: grid;
@@ -9,7 +14,7 @@ body {
 }
 
 header {
-    /* font-family: monospace; */
+    font-family: Segment7, sans-serif;
     text-align: center;
 }
 
